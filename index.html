@@ -1,0 +1,538 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Viagem a Bananeiras/PB - 20 a 23 de Novembro</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+    <!-- Menu de Navegação Fixo -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="nav-brand">Bananeiras/PB</div>
+            <div class="nav-menu" id="nav-menu">
+                <a href="#home" class="nav-link">Início</a>
+                <a href="#sobre" class="nav-link">Sobre</a>
+                <a href="#transporte" class="nav-link">Transporte</a>
+                <a href="#hospedagem" class="nav-link">Hospedagem</a>
+                <a href="#alimentacao" class="nav-link">Alimentação</a>
+                <a href="#atividades" class="nav-link">Atividades</a>
+                <a href="#custos" class="nav-link">Custos</a>
+                <a href="#roteiro" class="nav-link">Roteiro</a>
+                <a href="#dicas" class="nav-link">Dicas</a>
+            </div>
+            <div class="nav-toggle" id="nav-toggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Seção Hero -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1 class="hero-title">Viagem a Bananeiras/PB</h1>
+            <h2 class="hero-subtitle">20 a 23 de Novembro • Guia Completo para 5 Adultos</h2>
+            <p class="hero-description">Descubra o charme do brejo paraibano na cidade serrana de Bananeiras</p>
+            <div class="hero-stats">
+                <div class="stat">
+                    <div class="stat-number">127km</div>
+                    <div class="stat-label">de distância</div>
+                </div>
+                <div class="stat">
+                    <div class="stat-number">4 dias</div>
+                    <div class="stat-label">de aventura</div>
+                </div>
+                <div class="stat">
+                    <div class="stat-number">5 pessoas</div>
+                    <div class="stat-label">no grupo</div>
+                </div>
+            </div>
+            <button class="btn btn--primary btn--lg" onclick="scrollToSection('sobre')">Começar Planejamento</button>
+        </div>
+    </section>
+
+    <!-- Seção Sobre Bananeiras -->
+    <section id="sobre" class="section">
+        <div class="container">
+            <h2 class="section-title">Sobre Bananeiras</h2>
+            <div class="about-grid">
+                <div class="about-card">
+                    <div class="about-icon">🌿</div>
+                    <h3>Brejo Paraibano</h3>
+                    <p>Uma das principais cidades do brejo paraibano, conhecida por seu clima ameno e natureza exuberante.</p>
+                </div>
+                <div class="about-card">
+                    <div class="about-icon">🚂</div>
+                    <h3>História Ferroviária</h3>
+                    <p>Antiga estação da Estrada de Ferro Great Western, com o famoso Túnel da Viração de 1922.</p>
+                </div>
+                <div class="about-card">
+                    <div class="about-icon">🌡️</div>
+                    <h3>Clima Agradável</h3>
+                    <p>Temperatura média de 22°C, ideal para escapar do calor nordestino e curtir a natureza.</p>
+                </div>
+                <div class="about-card">
+                    <div class="about-icon">🏔️</div>
+                    <h3>Paisagens Serranas</h3>
+                    <p>Vista panorâmica de 5 municípios do Cruzeiro de Roma e cachoeiras cristalinas.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção Transporte -->
+    <section id="transporte" class="section section--alternate">
+        <div class="container">
+            <h2 class="section-title">Transporte</h2>
+            <div class="transport-info">
+                <div class="transport-card">
+                    <h3>Percurso</h3>
+                    <p><strong>Nova Parnamirim/Parnamirim → Bananeiras/PB</strong></p>
+                    <div class="transport-stats">
+                        <div class="transport-stat">
+                            <span class="transport-number">127 km</span>
+                            <span class="transport-label">Distância</span>
+                        </div>
+                        <div class="transport-stat">
+                            <span class="transport-number">2h17min</span>
+                            <span class="transport-label">Tempo</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="transport-card">
+                    <h3>Custo do Combustível</h3>
+                    <div class="fuel-breakdown">
+                        <div class="fuel-item">
+                            <span>Consumo do veículo:</span>
+                            <span><strong>12 km/l</strong></span>
+                        </div>
+                        <div class="fuel-item">
+                            <span>Combustível necessário:</span>
+                            <span><strong>21,17L</strong></span>
+                        </div>
+                        <div class="fuel-item">
+                            <span>Preço da gasolina:</span>
+                            <span><strong>R$ 5,85 - R$ 5,99</strong></span>
+                        </div>
+                        <div class="fuel-item fuel-total">
+                            <span>Custo total (ida/volta):</span>
+                            <span><strong>R$ 125,31</strong></span>
+                        </div>
+                        <div class="fuel-item fuel-per-person">
+                            <span>Por pessoa:</span>
+                            <span><strong>R$ 25,06</strong></span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção Hospedagem -->
+    <section id="hospedagem" class="section">
+        <div class="container">
+            <h2 class="section-title">Opções de Hospedagem</h2>
+            <div class="filters">
+                <button class="filter-btn active" data-filter="all">Todas</button>
+                <button class="filter-btn" data-filter="economico">Econômico</button>
+                <button class="filter-btn" data-filter="confortavel">Confortável</button>
+                <button class="filter-btn" data-filter="premium">Premium</button>
+            </div>
+            <div class="accommodation-grid" id="accommodation-grid">
+                <div class="accommodation-card" data-category="economico">
+                    <h3>Casa de Temporada - 3 quartos</h3>
+                    <div class="price">R$ 400<span>/diária</span></div>
+                    <div class="capacity">Capacidade: 6 pessoas</div>
+                    <div class="total-cost">Total 3 noites: <strong>R$ 1.200</strong></div>
+                    <div class="cost-per-person">Por pessoa: <strong>R$ 240</strong></div>
+                    <p>Casa com 3 quartos, cozinha equipada, estacionamento</p>
+                    <div class="pros">✓ Privacidade total ✓ Cozinha equipada</div>
+                </div>
+                
+                <div class="accommodation-card" data-category="confortavel">
+                    <h3>Serra Golfe Hotel - Quarto Padrão</h3>
+                    <div class="price">R$ 346<span>/diária</span></div>
+                    <div class="capacity">Capacidade: 2 pessoas</div>
+                    <div class="total-cost">Total 3 quartos (3 noites): <strong>R$ 3.114</strong></div>
+                    <div class="cost-per-person">Por pessoa: <strong>R$ 622,80</strong></div>
+                    <p>Hotel com 2 piscinas, restaurante e bar, café da manhã incluso</p>
+                    <div class="pros">✓ 2 piscinas ✓ Café incluso ✓ Boa infraestrutura</div>
+                </div>
+                
+                <div class="accommodation-card" data-category="premium">
+                    <h3>Pousada da Estação - Quarto Duplo</h3>
+                    <div class="price">R$ 500<span>/diária</span></div>
+                    <div class="capacity">Capacidade: 2 pessoas</div>
+                    <div class="total-cost">Total 3 quartos (3 noites): <strong>R$ 4.500</strong></div>
+                    <div class="cost-per-person">Por pessoa: <strong>R$ 900</strong></div>
+                    <p>Pousada histórica na antiga estação de trem, café da manhã incluso</p>
+                    <div class="pros">✓ Localização histórica ✓ Charme único ✓ Café incluso</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção Alimentação -->
+    <section id="alimentacao" class="section section--alternate">
+        <div class="container">
+            <h2 class="section-title">Alimentação</h2>
+            <div class="restaurant-grid">
+                <div class="restaurant-card">
+                    <h3>Grãos do Brejo</h3>
+                    <div class="restaurant-rating">⭐ 4.8 • #1 TripAdvisor</div>
+                    <div class="restaurant-category">Brasileira, Café</div>
+                    <div class="restaurant-price">R$ 35-60 por pessoa</div>
+                    <p>Travellers Choice, conhecido pela qualidade e ambiente acolhedor</p>
+                </div>
+                
+                <div class="restaurant-card">
+                    <h3>Estação Bananeiras</h3>
+                    <div class="restaurant-rating">⭐ 4.2</div>
+                    <div class="restaurant-category">Brasileira</div>
+                    <div class="restaurant-price">R$ 40-65 por pessoa</div>
+                    <p>Restaurante da pousada histórica com cardápio variado</p>
+                </div>
+                
+                <div class="restaurant-card">
+                    <h3>Terraço Lisboa</h3>
+                    <div class="restaurant-rating">⭐ 4.2</div>
+                    <div class="restaurant-category">Brasileira, Europeia</div>
+                    <div class="restaurant-price">R$ 45-70 por pessoa</div>
+                    <p>Vista panorâmica e ambiente agradável para jantar</p>
+                </div>
+            </div>
+            
+            <div class="food-budget">
+                <h3>Estimativa de Gastos com Alimentação</h3>
+                <div class="budget-grid">
+                    <div class="budget-item">
+                        <span class="budget-label">Econômico</span>
+                        <span class="budget-value">R$ 200/pessoa</span>
+                        <small>Restaurantes simples, 4 dias</small>
+                    </div>
+                    <div class="budget-item">
+                        <span class="budget-label">Intermediário</span>
+                        <span class="budget-value">R$ 260/pessoa</span>
+                        <small>Mix de opções, 4 dias</small>
+                    </div>
+                    <div class="budget-item">
+                        <span class="budget-label">Premium</span>
+                        <span class="budget-value">R$ 450/pessoa</span>
+                        <small>Melhores restaurantes, 4 dias</small>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção Atividades -->
+    <section id="atividades" class="section">
+        <div class="container">
+            <h2 class="section-title">Atrações e Atividades</h2>
+            
+            <h3>Atividades Pagas</h3>
+            <div class="activities-grid">
+                <div class="activity-card">
+                    <h4>Tour de Jipão - Rota Sul/Norte</h4>
+                    <div class="activity-price">R$ 110 por pessoa</div>
+                    <div class="activity-duration">⏱️ 4 horas</div>
+                    <p>Inclui transporte e guia especializado</p>
+                </div>
+                
+                <div class="activity-card">
+                    <h4>Passeio de Quadriciclo - Rota Básica</h4>
+                    <div class="activity-price">R$ 190 por pessoa</div>
+                    <div class="activity-duration">⏱️ 3 horas</div>
+                    <p>Rota básica passando pelos túneis históricos</p>
+                </div>
+                
+                <div class="activity-card">
+                    <h4>Cachoeira do Roncador</h4>
+                    <div class="activity-price">R$ 480 por pessoa</div>
+                    <div class="activity-duration">⏱️ 6 horas</div>
+                    <p>Dia completo na cachoeira com almoço incluído</p>
+                </div>
+                
+                <div class="activity-card">
+                    <h4>Tirolesa + Balanço Alteza</h4>
+                    <div class="activity-price">R$ 60 por pessoa</div>
+                    <div class="activity-duration">⏱️ 1 hora</div>
+                    <p>Duas atrações radicais com vistas incríveis</p>
+                </div>
+            </div>
+            
+            <h3>Atrações Gratuitas</h3>
+            <div class="free-attractions">
+                <div class="free-attraction">
+                    <h4>🚇 Túnel da Viração</h4>
+                    <p>Marco histórico da ferrovia de 1922</p>
+                </div>
+                <div class="free-attraction">
+                    <h4>⛪ Igreja Nossa Senhora do Livramento</h4>
+                    <p>Igreja histórica construída em 1861</p>
+                </div>
+                <div class="free-attraction">
+                    <h4>🏛️ Centro Histórico</h4>
+                    <p>Arquitetura colonial e casarões antigos</p>
+                </div>
+                <div class="free-attraction">
+                    <h4>🌅 Cruzeiro de Roma</h4>
+                    <p>Vista panorâmica de 5 municípios</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção Cenários de Custo -->
+    <section id="custos" class="section section--alternate">
+        <div class="container">
+            <h2 class="section-title">Cenários de Custo</h2>
+            
+            <div class="cost-scenarios">
+                <div class="scenario-card economico">
+                    <h3>ECONÔMICO</h3>
+                    <div class="scenario-total">R$ 575<span>/pessoa</span></div>
+                    <div class="scenario-breakdown">
+                        <div class="breakdown-item">
+                            <span>Hospedagem</span>
+                            <span>R$ 240</span>
+                        </div>
+                        <div class="breakdown-item">
+                            <span>Alimentação</span>
+                            <span>R$ 200</span>
+                        </div>
+                        <div class="breakdown-item">
+                            <span>Transporte</span>
+                            <span>R$ 25</span>
+                        </div>
+                        <div class="breakdown-item">
+                            <span>Atividades</span>
+                            <span>R$ 110</span>
+                        </div>
+                    </div>
+                    <div class="scenario-total-group">Total: R$ 2.875</div>
+                    <p>Casa de temporada, restaurantes simples, 1 tour de jipão</p>
+                </div>
+                
+                <div class="scenario-card intermediario">
+                    <h3>INTERMEDIÁRIO</h3>
+                    <div class="scenario-total">R$ 923<span>/pessoa</span></div>
+                    <div class="scenario-breakdown">
+                        <div class="breakdown-item">
+                            <span>Hospedagem</span>
+                            <span>R$ 448</span>
+                        </div>
+                        <div class="breakdown-item">
+                            <span>Alimentação</span>
+                            <span>R$ 260</span>
+                        </div>
+                        <div class="breakdown-item">
+                            <span>Transporte</span>
+                            <span>R$ 25</span>
+                        </div>
+                        <div class="breakdown-item">
+                            <span>Atividades</span>
+                            <span>R$ 190</span>
+                        </div>
+                    </div>
+                    <div class="scenario-total-group">Total: R$ 4.615</div>
+                    <p>Hotel confortável, restaurantes médios, quadriciclo básico</p>
+                </div>
+                
+                <div class="scenario-card confortavel">
+                    <h3>CONFORTÁVEL</h3>
+                    <div class="scenario-total">R$ 1.358<span>/pessoa</span></div>
+                    <div class="scenario-breakdown">
+                        <div class="breakdown-item">
+                            <span>Hospedagem</span>
+                            <span>R$ 623</span>
+                        </div>
+                        <div class="breakdown-item">
+                            <span>Alimentação</span>
+                            <span>R$ 340</span>
+                        </div>
+                        <div class="breakdown-item">
+                            <span>Transporte</span>
+                            <span>R$ 25</span>
+                        </div>
+                        <div class="breakdown-item">
+                            <span>Atividades</span>
+                            <span>R$ 370</span>
+                        </div>
+                    </div>
+                    <div class="scenario-total-group">Total: R$ 6.790</div>
+                    <p>Hotel premium, restaurantes bons, múltiplas atividades</p>
+                </div>
+                
+                <div class="scenario-card premium">
+                    <h3>PREMIUM</h3>
+                    <div class="scenario-total">R$ 1.915<span>/pessoa</span></div>
+                    <div class="scenario-breakdown">
+                        <div class="breakdown-item">
+                            <span>Hospedagem</span>
+                            <span>R$ 900</span>
+                        </div>
+                        <div class="breakdown-item">
+                            <span>Alimentação</span>
+                            <span>R$ 450</span>
+                        </div>
+                        <div class="breakdown-item">
+                            <span>Transporte</span>
+                            <span>R$ 25</span>
+                        </div>
+                        <div class="breakdown-item">
+                            <span>Atividades</span>
+                            <span>R$ 540</span>
+                        </div>
+                    </div>
+                    <div class="scenario-total-group">Total: R$ 9.575</div>
+                    <p>Pousada histórica, restaurantes premium, tours privativos</p>
+                </div>
+            </div>
+            
+            <div class="chart-container">
+                <h3>Comparativo de Custos</h3>
+                <div style="position: relative; height: 400px;">
+                    <canvas id="costsChart"></canvas>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção Roteiro -->
+    <section id="roteiro" class="section">
+        <div class="container">
+            <h2 class="section-title">Roteiro Sugerido</h2>
+            <div class="timeline">
+                <div class="timeline-item">
+                    <div class="timeline-date">20/11 (Quarta)</div>
+                    <div class="timeline-content">
+                        <h3>Chegada e Primeiro Contato</h3>
+                        <ul>
+                            <li>8h - Saída de Nova Parnamirim</li>
+                            <li>10h30 - Chegada em Bananeiras</li>
+                            <li>11h - Check-in na hospedagem</li>
+                            <li>12h - Almoço no Grãos do Brejo</li>
+                            <li>14h - Tour pelo centro histórico</li>
+                            <li>16h - Visita ao Túnel da Viração</li>
+                            <li>19h - Jantar no Terraço Lisboa</li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <div class="timeline-item">
+                    <div class="timeline-date">21/11 (Quinta)</div>
+                    <div class="timeline-content">
+                        <h3>Dia de Aventura na Natureza</h3>
+                        <ul>
+                            <li>8h - Café da manhã na hospedagem</li>
+                            <li>9h - Tour de Jipão - Rota da Cachoeira</li>
+                            <li>10h - Visita à Cachoeira do Roncador</li>
+                            <li>12h - Almoço no local da cachoeira</li>
+                            <li>15h - Tarde livre para descanso</li>
+                            <li>19h - Jantar na Estação Bananeiras</li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <div class="timeline-item">
+                    <div class="timeline-date">22/11 (Sexta)</div>
+                    <div class="timeline-content">
+                        <h3>Aventura e Despedida</h3>
+                        <ul>
+                            <li>8h - Café da manhã</li>
+                            <li>9h - Passeio de Quadriciclo</li>
+                            <li>11h - Visita ao Engenho Goiamunduba</li>
+                            <li>12h30 - Almoço em restaurante local</li>
+                            <li>15h - Tirolesa e Balanço Alteza</li>
+                            <li>17h - Pôr do sol no Cruzeiro de Roma</li>
+                            <li>19h - Jantar de despedida</li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <div class="timeline-item">
+                    <div class="timeline-date">23/11 (Sábado)</div>
+                    <div class="timeline-content">
+                        <h3>Retorno</h3>
+                        <ul>
+                            <li>8h - Café da manhã</li>
+                            <li>10h - Check-out</li>
+                            <li>11h - Compras de souvenirs</li>
+                            <li>13h - Última caminhada pelo centro</li>
+                            <li>14h - Partida para Nova Parnamirim</li>
+                            <li>16h30 - Chegada prevista</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção Dicas Práticas -->
+    <section id="dicas" class="section section--alternate">
+        <div class="container">
+            <h2 class="section-title">Dicas Práticas</h2>
+            <div class="tips-grid">
+                <div class="tip-card">
+                    <h3>🎒 O que levar</h3>
+                    <ul>
+                        <li>Roupas leves e agasalhos</li>
+                        <li>Tênis confortável</li>
+                        <li>Protetor solar</li>
+                        <li>Repelente</li>
+                        <li>Câmera fotográfica</li>
+                        <li>Medicamentos pessoais</li>
+                    </ul>
+                </div>
+                
+                <div class="tip-card">
+                    <h3>🌤️ Clima em Novembro</h3>
+                    <ul>
+                        <li>Temperatura média: 22°C</li>
+                        <li>Manhãs frescas (16-18°C)</li>
+                        <li>Tardes agradáveis (24-26°C)</li>
+                        <li>Baixo risco de chuva</li>
+                        <li>Ideal para atividades ao ar livre</li>
+                    </ul>
+                </div>
+                
+                <div class="tip-card">
+                    <h3>⏰ Melhores Horários</h3>
+                    <ul>
+                        <li>Cachoeiras: manhã (menos movimento)</li>
+                        <li>Centro histórico: tarde</li>
+                        <li>Pôr do sol: 17h no Cruzeiro de Roma</li>
+                        <li>Restaurantes: reservar com antecedência</li>
+                        <li>Atividades radicais: manhã ou tarde</li>
+                    </ul>
+                </div>
+                
+                <div class="tip-card">
+                    <h3>📞 Contatos Úteis</h3>
+                    <ul>
+                        <li>Prefeitura: (83) 3367-1016</li>
+                        <li>Posto de Saúde: (83) 3367-1234</li>
+                        <li>Polícia Militar: 190</li>
+                        <li>Bombeiros: 193</li>
+                        <li>SAMU: 192</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 Guia de Viagem Bananeiras/PB. Planejamento para 5 adultos.</p>
+        </div>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+</html>
